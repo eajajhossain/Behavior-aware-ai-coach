@@ -1,0 +1,74 @@
+[
+  {
+    "date": "2026-02-03T00:19:38.332267",
+    "features": {
+      "sleep_hours": 3.5,
+      "screen_time": 8.0,
+      "focus_app_time": 6.5,
+      "social_media_time": 1.5,
+      "mood": 0.7
+    },
+    "prediction": {
+      "productive": true,
+      "score": 0.7208333333333332,
+      "confidence": 0.7208333333333332
+    },
+    "intervention": {
+      "name": "Great job, keep it up"
+    }
+  },
+  {
+    "date": "2026-02-03T00:20:01.136903",
+    "features": {
+      "sleep_hours": 0.5,
+      "screen_time": 12.5,
+      "focus_app_time": 3.0,
+      "social_media_time": 9.5,
+      "mood": 0.9
+    },
+    "prediction": {
+      "productive": false,
+      "score": 0.0,
+      "confidence": 1.0
+    },
+    "intervention": {
+      "name": "Reduce screen time today"
+    }
+  },
+  {
+    "date": "2026-02-03T00:34:01.144255",
+    "features": {
+      "sleep_hours": 0.5,
+      "screen_time": 1.0,
+      "focus_app_time": 3.0,
+      "social_media_time": 0,
+      "mood": 0.9
+    },
+    "prediction": {
+      "productive": false,
+      "score": 0.4625,
+      "confidence": 0.5375
+    },
+    "intervention": {
+      "name": "Reduce screen time today"
+    }
+  },
+  {
+    "date": "2026-02-03T00:34:15.378922",
+    "features": {
+      "sleep_hours": 7.5,
+      "screen_time": 6.5,
+      "focus_app_time": 3.0,
+      "social_media_time": 3.5,
+      "mood": 0.9
+    },
+    "prediction": {
+      "productive": true,
+      "score": 0.7875,
+      "confidence": 0.7875
+    },
+    "intervention": {
+      "name": "Great job, keep it up"
+    }
+  }
+]
